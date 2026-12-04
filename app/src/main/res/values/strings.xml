@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghi Chú Nền</string>
+    <string name="accessibility_desc">Hỗ trợ thao tác nhanh bằng giọng nói trên thiết bị</string>
+</resources>
